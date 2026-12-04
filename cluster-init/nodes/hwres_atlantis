@@ -1,5 +1,5 @@
 # Hardware Profile: atlantis
-Last Updated: Thu Dec  3 00:05:01 UTC 2026
+Last Updated: Fri Dec  4 00:05:01 UTC 2026
 ---
 ## OS & Kernel
 Linux atlantis 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
@@ -14,8 +14,8 @@ NUMA node0 CPU(s):                       0-3
 
 ## Memory
                total        used        free      shared  buff/cache   available
-Mem:            10Gi       8.8Gi       141Mi       561Mi       2.6Gi       1.9Gi
-Swap:          3.3Gi       177Mi       3.1Gi
+Mem:            10Gi       9.2Gi       144Mi       598Mi       2.2Gi       1.4Gi
+Swap:          3.3Gi       189Mi       3.1Gi
 
 ## Block Devices (Disks)
 NAME                        SIZE FSTYPE      TYPE MOUNTPOINT
@@ -69,5 +69,6 @@ efivarfs                                               efivarfs        84K   21K
 movies_pool                                            fuse.mergerfs  1.8T  357G  1.4T  21% /mnt/movies_pool
 tvshows_pool                                           fuse.mergerfs  1.8T  753G  971G  44% /mnt/tvshows_pool
 audio_pool                                             fuse.mergerfs  1.8T  522G  1.3T  30% /mnt/audio_pool
-nexus_pool                                             fuse.mergerfs  8.6T  1.7T  6.8T  20% /mnt/nexus_pool
+nexus_pool                                             fuse.mergerfs  8.8T  1.7T  7.0T  19% /mnt/nexus_pool
 /dev/sdn                                               ext4           916G  964M  897G   1% /mnt/databox_10_931G_1
+/dev/sdm                                               ext4           220G   28K  215G   1% /mnt/databox_14_223G_3
