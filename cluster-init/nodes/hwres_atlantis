@@ -1,5 +1,5 @@
 # Hardware Profile: atlantis
-Last Updated: Sat Dec  5 00:05:01 UTC 2026
+Last Updated: Sun Dec  6 00:05:01 UTC 2026
 ---
 ## OS & Kernel
 Linux atlantis 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
@@ -14,8 +14,8 @@ NUMA node0 CPU(s):                       0-3
 
 ## Memory
                total        used        free      shared  buff/cache   available
-Mem:            10Gi       9.4Gi       316Mi       610Mi       1.9Gi       1.3Gi
-Swap:          3.3Gi       593Mi       2.7Gi
+Mem:            10Gi       9.5Gi       212Mi       625Mi       2.0Gi       1.1Gi
+Swap:          3.3Gi       741Mi       2.6Gi
 
 ## Block Devices (Disks)
 NAME                        SIZE FSTYPE      TYPE MOUNTPOINT
@@ -26,39 +26,31 @@ sda                       447.1G             disk
   ├─ubuntu--vg-ubuntu--lv   100G ext4        lvm  /
   └─ubuntu--vg-internal   344.1G ext4        lvm  /mnt/internal
 sdb                        59.5G ext4        disk /mnt/databox_01_59G_1
-sdc                       894.3G ext4        disk /mnt/databox_02_894G_1
-sdd                       894.3G ext4        disk /mnt/databox_03_894G_2
-sde                       894.3G ext4        disk /mnt/databox_05_894G_3
-sdf                       894.3G ext4        disk /mnt/databox_06_894G_4
-sdg                       894.3G ext4        disk /mnt/databox_08_894G_6
-sdh                       223.6G ext4        disk /mnt/databox_09_223G_1
-sdi                       894.3G ext4        disk /mnt/databox_12_894G_7
-sdj                       894.3G ext4        disk /mnt/databox_07_894G_5
-sdk                       894.3G ext4        disk /mnt/databox_13_894G_8
-sdl                       223.6G ext4        disk /mnt/databox_11_223G_2
-sdm                       223.6G ext4        disk /mnt/databox_14_223G_3
-sdn                       931.5G ext4        disk /mnt/databox_10_931G_1
+sdm                       223.6G ext4        disk /mnt/databox_11_223G_2
+sdn                       894.3G ext4        disk 
+sdo                       894.3G ext4        disk /mnt/databox_05_894G_3
+sdp                       894.3G ext4        disk /mnt/databox_08_894G_6
 sr0                        1024M             rom  
+sdq                       223.6G ext4        disk /mnt/databox_09_223G_1
+sdr                       223.6G ext4        disk /mnt/databox_14_223G_3
+sds                       894.3G ext4        disk /mnt/databox_12_894G_7
+sdt                       894.3G ext4        disk /mnt/databox_06_894G_4
+sdu                       465.8G ext4        disk /mnt/databox_04_465G_1
+sdv                       894.3G ext4        disk /mnt/databox_13_894G_8
+sdw                       894.3G ext4        disk /mnt/databox_07_894G_5
+sdx                       894.3G ext4        disk /mnt/databox_02_894G_1
 
 ## Mounted Filesystems
 Filesystem                                             Type           Size  Used Avail Use% Mounted on
 efivarfs                                               efivarfs        84K   21K   59K  27% /sys/firmware/efi/efivars
 /dev/mapper/ubuntu--vg-ubuntu--lv                      ext4            98G   65G   29G  70% /
+/dev/sdr                                               ext4           220G   28K  215G   1% /mnt/databox_14_223G_3
 /dev/mapper/ubuntu--vg-internal                        ext4           338G  3.7G  317G   2% /mnt/internal
 /dev/sda2                                              ext4           2.0G  201M  1.6G  11% /boot
 /dev/sda1                                              vfat           1.1G  6.2M  1.1G   1% /boot/efi
-/dev/sde                                               ext4           880G  521G  341G  61% /mnt/databox_05_894G_3
 /dev/sdd                                               ext4           880G  753G  110G  88% /mnt/databox_03_894G_2
-/dev/sdc                                               ext4           880G  357G  505G  42% /mnt/databox_02_894G_1
-/dev/sdf                                               ext4           880G   52K  862G   1% /mnt/databox_06_894G_4
 /dev/sdb                                               ext4            59G   31G   27G  54% /mnt/databox_01_59G_1
-/dev/sdj                                               ext4           880G   28K  862G   1% /mnt/databox_07_894G_5
-/dev/sdg                                               ext4           880G   28K  862G   1% /mnt/databox_08_894G_6
-/dev/sdh                                               ext4           220G   32K  215G   1% /mnt/databox_09_223G_1
-/dev/sdl                                               ext4           220G   28K  215G   1% /mnt/databox_11_223G_2
-/dev/sdi                                               ext4           880G   28K  862G   1% /mnt/databox_12_894G_7
 192.168.1.160:/mnt/tvshows_pool                        nfs4           1.8T  753G  971G  44% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/tvshows-pool
-/dev/sdk                                               ext4           880G   28K  862G   1% /mnt/databox_13_894G_8
 192.168.1.160:/mnt/movies_pool                         nfs4           1.8T  357G  1.4T  21% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/movies-pool
 192.168.1.160:/mnt/internal/appdata/homarr_v1          nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/7595567a-64fd-4b8b-a2bf-2c413da325c0/volumes/kubernetes.io~nfs/homarr-nfs-pv
 192.168.1.160:/mnt/internal/appdata/authentik/media    nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/70b02633-9ebf-476d-b5ca-9a6f5025fdd8/volumes/kubernetes.io~nfs/authentik-media-pv
@@ -68,9 +60,16 @@ efivarfs                                               efivarfs        84K   21K
 192.168.1.160:/mnt/internal/appdata/tdarr/temp         nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/temp-cache
 movies_pool                                            fuse.mergerfs  1.8T  357G  1.4T  21% /mnt/movies_pool
 tvshows_pool                                           fuse.mergerfs  1.8T  753G  971G  44% /mnt/tvshows_pool
-audio_pool                                             fuse.mergerfs  1.8T  522G  1.3T  30% /mnt/audio_pool
-nexus_pool                                             fuse.mergerfs  8.8T  1.7T  7.0T  19% /mnt/nexus_pool
-audio_pool                                             fuse.mergerfs  1.8T  522G  1.3T  30% /var/lib/kubelet/pods/ea877b15-4f13-469e-8a78-ad01aaf774f2/volumes/kubernetes.io~local-volume/qbit-music-pv
-audio_pool                                             fuse.mergerfs  1.8T  522G  1.3T  30% /var/lib/kubelet/pods/ea877b15-4f13-469e-8a78-ad01aaf774f2/volumes/kubernetes.io~local-volume/qbit-adult-pv
-/dev/sdn                                               ext4           916G  964M  897G   1% /mnt/databox_10_931G_1
-/dev/sdm                                               ext4           220G   28K  215G   1% /mnt/databox_14_223G_3
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /mnt/audio_pool
+nexus_pool                                             fuse.mergerfs  8.4T  1.7T  6.6T  20% /mnt/nexus_pool
+/dev/sdf                                               ext4           880G   52K  862G   1% /var/lib/kubelet/pods/ea877b15-4f13-469e-8a78-ad01aaf774f2/volumes/kubernetes.io~local-volume/qbit-base-pv
+/dev/sdm                                               ext4           220G   28K  215G   1% /mnt/databox_11_223G_2
+/dev/sdp                                               ext4           880G   28K  862G   1% /mnt/databox_08_894G_6
+/dev/sds                                               ext4           880G   28K  862G   1% /mnt/databox_12_894G_7
+/dev/sdv                                               ext4           880G   28K  862G   1% /mnt/databox_13_894G_8
+/dev/sdx                                               ext4           880G  357G  505G  42% /mnt/databox_02_894G_1
+/dev/sdw                                               ext4           880G   28K  862G   1% /mnt/databox_07_894G_5
+/dev/sdu                                               ext4           458G   28K  449G   1% /mnt/databox_04_465G_1
+/dev/sdo                                               ext4           880G  521G  341G  61% /mnt/databox_05_894G_3
+/dev/sdt                                               ext4           880G   52K  862G   1% /mnt/databox_06_894G_4
+/dev/sdq                                               ext4           220G   32K  215G   1% /mnt/databox_09_223G_1
