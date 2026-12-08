@@ -1,5 +1,5 @@
 # Hardware Profile: atlantis
-Last Updated: Sun Dec  6 00:05:01 UTC 2026
+Last Updated: Tue Dec  8 00:05:01 UTC 2026
 ---
 ## OS & Kernel
 Linux atlantis 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
@@ -14,8 +14,8 @@ NUMA node0 CPU(s):                       0-3
 
 ## Memory
                total        used        free      shared  buff/cache   available
-Mem:            10Gi       9.5Gi       212Mi       625Mi       2.0Gi       1.1Gi
-Swap:          3.3Gi       741Mi       2.6Gi
+Mem:            10Gi       9.4Gi       210Mi       607Mi       1.9Gi       1.2Gi
+Swap:          3.3Gi       922Mi       2.4Gi
 
 ## Block Devices (Disks)
 NAME                        SIZE FSTYPE      TYPE MOUNTPOINT
@@ -27,15 +27,14 @@ sda                       447.1G             disk
   └─ubuntu--vg-internal   344.1G ext4        lvm  /mnt/internal
 sdb                        59.5G ext4        disk /mnt/databox_01_59G_1
 sdm                       223.6G ext4        disk /mnt/databox_11_223G_2
-sdn                       894.3G ext4        disk 
+sdn                       894.3G ext4        disk /mnt/databox_03_894G_2
 sdo                       894.3G ext4        disk /mnt/databox_05_894G_3
 sdp                       894.3G ext4        disk /mnt/databox_08_894G_6
 sr0                        1024M             rom  
 sdq                       223.6G ext4        disk /mnt/databox_09_223G_1
-sdr                       223.6G ext4        disk /mnt/databox_14_223G_3
+sdr                       465.8G ext4        disk /mnt/databox_04_465G_1
 sds                       894.3G ext4        disk /mnt/databox_12_894G_7
 sdt                       894.3G ext4        disk /mnt/databox_06_894G_4
-sdu                       465.8G ext4        disk /mnt/databox_04_465G_1
 sdv                       894.3G ext4        disk /mnt/databox_13_894G_8
 sdw                       894.3G ext4        disk /mnt/databox_07_894G_5
 sdx                       894.3G ext4        disk /mnt/databox_02_894G_1
@@ -43,13 +42,12 @@ sdx                       894.3G ext4        disk /mnt/databox_02_894G_1
 ## Mounted Filesystems
 Filesystem                                             Type           Size  Used Avail Use% Mounted on
 efivarfs                                               efivarfs        84K   21K   59K  27% /sys/firmware/efi/efivars
-/dev/mapper/ubuntu--vg-ubuntu--lv                      ext4            98G   65G   29G  70% /
-/dev/sdr                                               ext4           220G   28K  215G   1% /mnt/databox_14_223G_3
+/dev/mapper/ubuntu--vg-ubuntu--lv                      ext4            98G   65G   28G  70% /
 /dev/mapper/ubuntu--vg-internal                        ext4           338G  3.7G  317G   2% /mnt/internal
 /dev/sda2                                              ext4           2.0G  201M  1.6G  11% /boot
 /dev/sda1                                              vfat           1.1G  6.2M  1.1G   1% /boot/efi
-/dev/sdd                                               ext4           880G  753G  110G  88% /mnt/databox_03_894G_2
-/dev/sdb                                               ext4            59G   31G   27G  54% /mnt/databox_01_59G_1
+/dev/sdn                                               ext4           880G  753G  109G  88% /mnt/databox_03_894G_2
+/dev/sdb                                               ext4            59G   31G   27G  55% /mnt/databox_01_59G_1
 192.168.1.160:/mnt/tvshows_pool                        nfs4           1.8T  753G  971G  44% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/tvshows-pool
 192.168.1.160:/mnt/movies_pool                         nfs4           1.8T  357G  1.4T  21% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/movies-pool
 192.168.1.160:/mnt/internal/appdata/homarr_v1          nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/7595567a-64fd-4b8b-a2bf-2c413da325c0/volumes/kubernetes.io~nfs/homarr-nfs-pv
@@ -58,11 +56,6 @@ efivarfs                                               efivarfs        84K   21K
 192.168.1.160:/mnt/internal/appdata/authentik/media    nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/32350053-8ae3-4114-b367-947e5bbcd57c/volumes/kubernetes.io~nfs/authentik-media-pv
 192.168.1.160:/mnt/internal/appdata/uptimekuma         nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/40d356a5-cade-4416-9b0d-68f46dd0a9dd/volumes/kubernetes.io~nfs/uptimekuma-pv
 192.168.1.160:/mnt/internal/appdata/tdarr/temp         nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/temp-cache
-movies_pool                                            fuse.mergerfs  1.8T  357G  1.4T  21% /mnt/movies_pool
-tvshows_pool                                           fuse.mergerfs  1.8T  753G  971G  44% /mnt/tvshows_pool
-audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /mnt/audio_pool
-nexus_pool                                             fuse.mergerfs  8.4T  1.7T  6.6T  20% /mnt/nexus_pool
-/dev/sdf                                               ext4           880G   52K  862G   1% /var/lib/kubelet/pods/ea877b15-4f13-469e-8a78-ad01aaf774f2/volumes/kubernetes.io~local-volume/qbit-base-pv
 /dev/sdm                                               ext4           220G   28K  215G   1% /mnt/databox_11_223G_2
 /dev/sdp                                               ext4           880G   28K  862G   1% /mnt/databox_08_894G_6
 /dev/sds                                               ext4           880G   28K  862G   1% /mnt/databox_12_894G_7
@@ -73,3 +66,41 @@ nexus_pool                                             fuse.mergerfs  8.4T  1.7T
 /dev/sdo                                               ext4           880G  521G  341G  61% /mnt/databox_05_894G_3
 /dev/sdt                                               ext4           880G   52K  862G   1% /mnt/databox_06_894G_4
 /dev/sdq                                               ext4           220G   32K  215G   1% /mnt/databox_09_223G_1
+movies_pool                                            fuse.mergerfs  1.8T  357G  1.4T  21% /mnt/movies_pool
+tvshows_pool                                           fuse.mergerfs  1.8T  753G  971G  44% /mnt/tvshows_pool
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /mnt/audio_pool
+nexus_pool                                             fuse.mergerfs  8.2T  1.7T  6.4T  21% /mnt/nexus_pool
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /var/lib/kubelet/pods/8cd343bb-0256-41ac-9d7e-65e87ddafcc8/volumes/kubernetes.io~local-volume/qbit-music-pv
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /var/lib/kubelet/pods/8cd343bb-0256-41ac-9d7e-65e87ddafcc8/volumes/kubernetes.io~local-volume/qbit-adult-pv
+Filesystem                                             Type           Size  Used Avail Use% Mounted on
+efivarfs                                               efivarfs        84K   21K   59K  27% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv                      ext4            98G   65G   29G  70% /
+/dev/mapper/ubuntu--vg-internal                        ext4           338G  3.7G  317G   2% /mnt/internal
+/dev/sda2                                              ext4           2.0G  201M  1.6G  11% /boot
+/dev/sda1                                              vfat           1.1G  6.2M  1.1G   1% /boot/efi
+/dev/sdn                                               ext4           880G  753G  109G  88% /mnt/databox_03_894G_2
+/dev/sdb                                               ext4            59G   31G   27G  55% /mnt/databox_01_59G_1
+192.168.1.160:/mnt/tvshows_pool                        nfs4           1.8T  753G  971G  44% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/tvshows-pool
+192.168.1.160:/mnt/movies_pool                         nfs4           1.8T  357G  1.4T  21% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/movies-pool
+192.168.1.160:/mnt/internal/appdata/homarr_v1          nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/7595567a-64fd-4b8b-a2bf-2c413da325c0/volumes/kubernetes.io~nfs/homarr-nfs-pv
+192.168.1.160:/mnt/internal/appdata/authentik/media    nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/70b02633-9ebf-476d-b5ca-9a6f5025fdd8/volumes/kubernetes.io~nfs/authentik-media-pv
+192.168.1.160:/mnt/internal/appdata/authentik/postgres nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/d54cc7a1-c1fb-4c1b-8bd1-d5380082a274/volumes/kubernetes.io~nfs/authentik-postgres-pv
+192.168.1.160:/mnt/internal/appdata/authentik/media    nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/32350053-8ae3-4114-b367-947e5bbcd57c/volumes/kubernetes.io~nfs/authentik-media-pv
+192.168.1.160:/mnt/internal/appdata/uptimekuma         nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/40d356a5-cade-4416-9b0d-68f46dd0a9dd/volumes/kubernetes.io~nfs/uptimekuma-pv
+192.168.1.160:/mnt/internal/appdata/tdarr/temp         nfs4           338G  3.7G  317G   2% /var/lib/kubelet/pods/bbe98595-ee2a-4191-af41-c4cb66a0a369/volumes/kubernetes.io~nfs/temp-cache
+/dev/sdm                                               ext4           220G   28K  215G   1% /mnt/databox_11_223G_2
+/dev/sdp                                               ext4           880G   28K  862G   1% /mnt/databox_08_894G_6
+/dev/sds                                               ext4           880G   28K  862G   1% /mnt/databox_12_894G_7
+/dev/sdv                                               ext4           880G   28K  862G   1% /mnt/databox_13_894G_8
+/dev/sdx                                               ext4           880G  357G  505G  42% /mnt/databox_02_894G_1
+/dev/sdw                                               ext4           880G   28K  862G   1% /mnt/databox_07_894G_5
+/dev/sdo                                               ext4           880G  521G  341G  61% /mnt/databox_05_894G_3
+/dev/sdt                                               ext4           880G   52K  862G   1% /mnt/databox_06_894G_4
+/dev/sdq                                               ext4           220G   32K  215G   1% /mnt/databox_09_223G_1
+movies_pool                                            fuse.mergerfs  1.8T  357G  1.4T  21% /mnt/movies_pool
+tvshows_pool                                           fuse.mergerfs  1.8T  753G  971G  44% /mnt/tvshows_pool
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /mnt/audio_pool
+nexus_pool                                             fuse.mergerfs  8.2T  1.7T  6.4T  21% /mnt/nexus_pool
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /var/lib/kubelet/pods/8cd343bb-0256-41ac-9d7e-65e87ddafcc8/volumes/kubernetes.io~local-volume/qbit-music-pv
+audio_pool                                             fuse.mergerfs  880G  521G  341G  61% /var/lib/kubelet/pods/8cd343bb-0256-41ac-9d7e-65e87ddafcc8/volumes/kubernetes.io~local-volume/qbit-adult-pv
+/dev/sdr                                               ext4           458G   28K  449G   1% /mnt/databox_04_465G_1
