@@ -1,5 +1,5 @@
 # Hardware Profile: atlantis
-Last Updated: Tue Dec 22 00:05:01 UTC 2026
+Last Updated: Wed Dec 23 00:05:01 UTC 2026
 ---
 ## OS & Kernel
 Linux atlantis 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
@@ -14,8 +14,8 @@ NUMA node0 CPU(s):                       0-3
 
 ## Memory
                total        used        free      shared  buff/cache   available
-Mem:            10Gi       7.0Gi       200Mi       187Mi       4.0Gi       3.7Gi
-Swap:          3.3Gi        18Mi       3.3Gi
+Mem:            10Gi       7.3Gi       168Mi       211Mi       3.7Gi       3.4Gi
+Swap:          3.3Gi       102Mi       3.2Gi
 
 ## Block Devices (Disks)
 NAME                        SIZE FSTYPE      TYPE MOUNTPOINT
@@ -31,7 +31,7 @@ sr0                        1024M             rom
 ## Mounted Filesystems
 Filesystem                                             Type           Size  Used Avail Use% Mounted on
 efivarfs                                               efivarfs        84K   24K   55K  31% /sys/firmware/efi/efivars
-/dev/mapper/ubuntu--vg-ubuntu--lv                      ext4            98G   77G   17G  83% /
+/dev/mapper/ubuntu--vg-ubuntu--lv                      ext4            98G   67G   27G  72% /
 /dev/sda2                                              ext4           2.0G  201M  1.6G  11% /boot
 /dev/sda1                                              vfat           1.1G  6.2M  1.1G   1% /boot/efi
 /dev/mapper/ubuntu--vg-internal                        ext4           338G  3.7G  317G   2% /mnt/internal
